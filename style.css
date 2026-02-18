@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body{
+    transition: all 0.5s linear;
+}
+.mode{
+    color: white;
+    background-color: rgb(2, 2, 55);
+}
+
+.modeBtn{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    box-shadow: 1px 3px 8px #878686;
+    border: none;
+    border-radius: 10px;
+    width: 4vw;
+    height: 3vh;
+    color: rgb(87, 87, 232);
+    background-color: rgb(184, 194, 204);
+}
+
+h1,h3{
+    margin: 20px;
+    text-align: center;
+    min-height: 20px;
+}
+
+.container{
+    width: 100vw;
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.container form{
+    min-height: 10vh;
+    min-width: 80vh;
+}
+
+.container .form1 input{
+    box-shadow: 1px 3px 8px #878686;
+}
+
+.container form input{
+    width: 20vw;
+    height: 5vh;
+    border: 0.1px solid blue;
+    border-radius: 20px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 20px;
+}
+
+.container form button{
+    color: white;
+    background-color: rgb(49, 49, 225);
+    border: none;
+    width: 5vw;
+    height: 5vh;
+    border-radius: 10px;
+}
+
+.form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.form input{
+    margin: 10px;
+}
